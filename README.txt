@@ -1,4 +1,4 @@
- MODEL TOWN — LATEST CONTENT UPDATE
+ GULSHAN MODEL TOWN — LATEST CONTENT UPDATE
 
 Design, navigation, images, logo, styling and responsive layout are retained.
 
